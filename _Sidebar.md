@@ -1,0 +1,6 @@
+[我的课程主页](http://liuii.github.io)  
+[教学资源网站](http://w.scse.hebut.edu.cn)  
+[基础教学部](http://it.scse.hebut.edu.cn)  
+[开放式考试系统](http://octs.scse.hebut.edu.cn)  
+[学院网站](http://www.scse.hebut.edu.cn)  
+[学校网站](http://www.hebut.edu.cn)  
