@@ -1,1 +1,1 @@
-# Welcome to the guestBook wiki!
+Welcome to the guestBook wiki!
